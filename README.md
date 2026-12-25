@@ -21,7 +21,7 @@
 
 - Building **native macOS applications** with clean, high-contrast **OLED-inspired UI**.
 - Focused on **local-first**, **privacy & encryption**, and **automation** tools.
-- Always learning, shipping, and refining ideas in code.
+- Willing to collaborate with individuals to learn and grow.
 
 ---
 

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./ijah9_github_banner_1798160920178.jpg" alt="Welcome to Ijah9's World" width="100%" />
+  <img src="./assets/banner.jpg" alt="Welcome to Ijah9's World" width="100%" />
 </p>
 
 <p align="center">
@@ -57,6 +57,10 @@
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=Ijah9&show_icons=true&bg_color=000000&border_color=00e5ff&title_color=00e5ff&icon_color=ff2a85&text_color=e0e0e0&hide_title=false" alt="Ijah9's GitHub Stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ijah9&layout=compact&bg_color=000000&border_color=b347ff&title_color=b347ff&text_color=e0e0e0" alt="Ijah9's Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Ijah9&theme=dark&background=000000&border=ff2a85&stroke=b347ff&ring=00e5ff&fire=ff2a85&currStreakNum=00e5ff&sideNums=e0e0e0&currStreakLabel=00e5ff&sideLabels=b347ff&dates=9e9e9e" alt="Ijah9's GitHub Streak" />
 </p>
 
 ---

@@ -65,14 +65,6 @@
 
 ---
 
-### Mood
-
-<p align="center">
-  <img src="./assets/meme-it-works-on-my-machine.png" alt="It works on my machine — ship it, don't ask questions" width="420" />
-</p>
-
----
-
 <p align="center">
   <sub>Thanks for stopping by — check out my <a href="https://github.com/Ijah9?tab=repositories">public repositories</a> to see what I'm building.</sub>
 </p>

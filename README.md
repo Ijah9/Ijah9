@@ -30,6 +30,7 @@
 | Project | Description | Language |
 | --- | --- | --- |
 | [**omni-vault**](https://github.com/Ijah9/omni-vault) | Local-first encrypted container for macOS with a VeraCrypt-inspired format, hidden/decoy payloads, backup headers, keyfiles, and a SwiftUI + OmniKit OLED UI. | `Swift` |
+| [**matrix-protector**](https://github.com/Ijah9/matrix-protector) | Local-first security bot for your browser and computer: ad/tracker blocking, popup blocking, fingerprint cloaking, phishing warnings, extension auditing and posture scans. Zero telemetry. | `JavaScript` |
 | [**Trickbook**](https://github.com/Ijah9/Trickbook) | A native macOS app for storing math tricks of all types, complete with examples and tutorials. | `Swift` |
 | [**Workflow-Automation**](https://github.com/Ijah9/Workflow-Automation) | Workflow orchestrator for automating tasks and processes. | `JavaScript` |
 
